@@ -1,0 +1,42 @@
+=========================================================
+  LAUNCH CHECKLIST — 931 Auto Repair and Towing
+  by BizzBooster
+=========================================================
+
+THIS ONE IS EASY — IT'S A SINGLE FILE. No images folder.
+
+STEP 1 — CREATE THE REPO
+  - github.com -> "+" -> New repository
+  - Name: 931-auto-repair  |  Public  |  do NOT initialize
+
+STEP 2 — UPLOAD
+  - Add file -> Upload files
+  - Drag: index.html + README.md   (that's it)
+  - Commit changes
+
+STEP 3 — TURN ON PAGES
+  - Settings -> Pages -> Deploy from a branch -> main / (root) -> Save
+
+STEP 4 — LINK (~1-2 min)
+  - https://YOUR_USERNAME.github.io/931-auto-repair/
+
+STEP 5 — TEST ON YOUR PHONE
+  [ ] STICKY BAR bottom: Call | Directions | Message
+  [ ] SHOP LOG: tap "Nissan" -> 2 tickets. Tap "Towing" -> 2 tickets.
+      Tap "Mercedes" + "Brakes" -> 1 ticket. Count updates each time.
+  [ ] Try "Ram" + "Brakes" -> empty state appears with a call prompt
+  [ ] Tap Call -> dials 931-743-5087
+  [ ] Tap Directions -> Google Maps opens on 79 Bridge Builders Rd
+  [ ] Hero text has clear space on the left
+  [ ] Nav hamburger opens
+
+STEP 6 — ASK THE OWNER (in priority order)
+  [ ] FULL HOURS. Google only shows "Opens 8 AM". The site currently says
+      "Call to confirm". Get Mon-Sun hours and I'll drop them in.
+  [ ] ADD THE WEBSITE TO GOOGLE. His listing literally says "Add website" —
+      it's empty. Adding this URL is free and will help him rank locally.
+      Biggest free win available to him right now.
+  [ ] Any email address? None was found anywhere.
+  [ ] More job posts -> more Shop Log tickets. Every Facebook job he posts
+      can be added to the JOBS array. The site gets better as he works.
+=========================================================
